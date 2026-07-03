@@ -29,7 +29,7 @@ cd compton-corollary
 python3 compton_ratios.py
 ```
 
-Output reproduces the §3 table line-for-line, including the headline numbers:
+Output reproduces the corrected §3 table line-for-line, including the E₈ headline (as of paper v0.5, which fixed transcription errors in the G₂/F₄/E₇ log₂ cells):
 - E₈ at **92.6%** (linear) / **98.8%** (log₂) of e^(2π)
 - The ceiling: e^(2π) ≈ **535.49** ≈ **9.06 qubits**
 
